@@ -1,0 +1,7 @@
+interface:
+  display_name: "帧选 · Remotion 风格选择器"
+  icon_small: "./assets/framepick.svg"
+  icon_large: "./assets/framepick.svg"
+  brand_color: "#3556F5"
+  short_description: "从本机风格库推荐画风、动效与模板，打开帧选并读取已确认方案"
+  default_prompt: "用 $framepick 为这期视频推荐 Remotion 画风、动效和模板，调起帧选，等我确认后读取方案。"
