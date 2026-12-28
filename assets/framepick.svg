@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none">
+  <title>帧选 · 晴沐智坊</title>
+  <defs>
+    <linearGradient id="blue" x1="5" y1="0" x2="86" y2="96" gradientUnits="userSpaceOnUse"><stop stop-color="#268BFF"/><stop offset=".48" stop-color="#3556F5"/><stop offset="1" stop-color="#5325C8"/></linearGradient>
+    <linearGradient id="fold" x1="69" y1="45" x2="33" y2="73" gradientUnits="userSpaceOnUse"><stop stop-color="#478FEB"/><stop offset=".52" stop-color="#55F0EA"/><stop offset="1" stop-color="#8AFFDB"/></linearGradient>
+    <linearGradient id="top" x1="39" y1="19" x2="60" y2="57" gradientUnits="userSpaceOnUse"><stop stop-color="white"/><stop offset="1" stop-color="#E4F5FF"/></linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="24" fill="url(#blue)"/>
+  <path d="M18 54 34 70 70 48" stroke="#152AA2" stroke-opacity=".34" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 3)"/>
+  <path d="M18 53 34 69 70 47" stroke="url(#fold)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 41V27.5C24 20 30.7 16.2 37.3 19.9L72.4 40.1C79.6 44.2 79.2 51.7 72.4 55.6L64.2 60.5C65.7 55.1 63.5 51 58.2 47.9L36 35.1V41A6 6 0 0 1 24 41Z" fill="url(#top)"/>
+</svg>
